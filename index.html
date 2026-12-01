@@ -275,7 +275,7 @@ volumes:
               <li>Run <code>docker compose up -d</code>.</li>
               <li>Read the one-time setup code with <code>docker compose logs open-parcels</code>.</li>
               <li>Open <code>http://localhost:3000</code>, enter the code and choose the admin password. Set a reader password too (<code>OPENPARCELS_PASSWORD</code>, or Settings → Security): without one, anyone who can reach the server can read every parcel and order.</li>
-              <li>Images for amd64 and arm64: <code>:latest</code> follows the releases, <code>:2.0</code> the 2.0 releases, <code>:2.0.0</code> stays on that release, <code>:dev</code> is the newest development build. Coming from version 1? Its database is not read on its own: see <a href="https://github.com/open-parcels/open-parcels#migrating">Migrating</a> in the README.</li>
+              <li>Images for amd64 and arm64: <code>:latest</code> is the newest build, bug fixes included, <code>:2.0</code> follows the 2.0 releases, <code>:2.0.0</code> stays on that release, <code>:sha-&lt;commit&gt;</code> pins one build. Coming from version 1? Its database is not read on its own: see <a href="https://github.com/open-parcels/open-parcels#migrating">Migrating</a> in the README.</li>
               <li>The image comes from Docker Hub. If Docker Hub has problems (an outage or its pull limit), use the mirror on GHCR with the same tags: <code>ghcr.io/open-parcels/open-parcels:latest</code>.</li>
             </ol>
           </article>
