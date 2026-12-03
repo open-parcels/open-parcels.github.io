@@ -129,8 +129,16 @@
             <p>One multi-arch image (amd64, arm64; about 280 MB) for Docker and Unraid, and a prebuilt Home Assistant app for amd64 and Raspberry Pi. Read-only root, non-root user.</p>
           </article>
           <article class="panel card">
+            <h3>Notifications</h3>
+            <p>ntfy, email, webhook and Apprise, each with its own rules: which events, quiet hours, or one digest an hour or a day.</p>
+          </article>
+          <article class="panel card">
+            <h3>Themes and more providers</h3>
+            <p>A theme for every carrier, light and dark. Install further providers and notification services from a git repository; each runs in a sandbox of its own.</p>
+          </article>
+          <article class="panel card">
             <h3>Planned</h3>
-            <p>Notifications through consumers (ntfy, email, webhook, Apprise), client libraries and an Android app. These are plans, not shipped yet.</p>
+            <p>Client libraries and an Android app. These are plans, not shipped yet.</p>
           </article>
         </div>
       </section>
@@ -141,7 +149,7 @@
           Generated from
           <a href="https://github.com/open-parcels/open-parcels-rules/blob/main/data/carriers.yaml">open-parcels-rules/data/carriers.yaml</a>.
           Recognising a carrier's tracking numbers does not always mean a live lookup; see the
-          <a href="https://github.com/open-parcels/open-parcels/tree/main/server/src/carriers">server's carrier providers</a>
+          <a href="https://github.com/open-parcels/open-parcels-providers/tree/main/providers">carrier providers</a>
           for which carriers it can query.
         </p>
         <!-- carriers:start -->
@@ -331,6 +339,14 @@ volumes:
           <a class="panel card link" href="https://github.com/open-parcels/open-parcels-rules">
             <h3>open-parcels-rules</h3>
             <p>Shared knowledge: tracking-number formats, carrier status tables, expected-delivery phrases and shipping-email rules, with a TypeScript engine.</p>
+          </a>
+          <a class="panel card link" href="https://github.com/open-parcels/open-parcels-providers">
+            <h3>open-parcels-providers</h3>
+            <p>The official carrier and shop providers and a theme for every carrier; every image ships with them.</p>
+          </a>
+          <a class="panel card link" href="https://github.com/open-parcels/open-parcels-registry">
+            <h3>open-parcels-registry</h3>
+            <p>The signed list of reviewed third-party providers, themes and consumers, and the blocklist.</p>
           </a>
           <a class="panel card link" href="https://github.com/open-parcels/open-parcels-ha">
             <h3>open-parcels-ha</h3>
