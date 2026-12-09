@@ -180,7 +180,8 @@ section {
   font-weight: 600;
 }
 .btn.primary {
-  background: linear-gradient(135deg, var(--accent), var(--violet));
+  /* Fixed darker stops: white text keeps at least 4.5:1 in both themes. */
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
   color: #fff;
   border: none;
 }
